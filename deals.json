@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "deals": [
     {
       "id": "bank-switch-santander-2026-10",
@@ -50,7 +50,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-10-27",
       "validTo": "2026-12-09",
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "current-account"
@@ -107,7 +107,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-10-01",
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "current-account"
@@ -163,7 +163,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-06-15",
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "current-account"
@@ -218,7 +218,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-09-14",
       "validTo": "2026-12-02",
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "current-account"
@@ -276,7 +276,7 @@
       "source": "https://www.lloydsbank.com/current-accounts/switch.html",
       "validFrom": null,
       "validTo": "2027-01-08",
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "current-account"
@@ -329,7 +329,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-11-16",
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "current-account"
@@ -383,7 +383,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-05-21",
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "current-account"
@@ -439,7 +439,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "current-account"
@@ -486,7 +486,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "savings"
@@ -534,7 +534,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "savings"
@@ -582,7 +582,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "savings"
@@ -630,7 +630,7 @@
       "source": "https://www.moneysavingexpert.com/savings/savings-accounts-best-interest/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "savings"
@@ -678,7 +678,7 @@
       "source": "https://www.moneysavingexpert.com/savings/savings-accounts-best-interest/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "savings"
@@ -724,7 +724,7 @@
       "source": "https://www.moneysavingexpert.com/savings/savings-accounts-best-interest/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "savings"
@@ -770,7 +770,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-cash-isa/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "savings"
@@ -819,7 +819,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "current-account"
@@ -868,7 +868,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "current-account"
@@ -922,58 +922,10 @@
       "source": "https://www.moneysavingexpert.com/credit-cards/cashback-credit-cards/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
       "match": {
         "needs": [
           "current-account"
-        ],
-        "minMonthlyIn": null,
-        "minMonthlySpend": null
-      }
-    },
-    {
-      "id": "energy-fix-fuse-24m",
-      "kind": "energy",
-      "provider": "Fuse Energy",
-      "group": null,
-      "title": "Fuse 24-month fix, 1.3% above today's cap",
-      "summary": "Fuse November 2026 Fixed (24m), 1.3% above the October cap and 19.4% below the January cap (£2,166, +26%). Ends 5pm Fri 27 Nov (MSE).",
-      "value": {
-        "text": "1.3% above today's cap",
-        "amount": null,
-        "unit": "GBP per year"
-      },
-      "conditions": [
-        "24-month fix, £50 per fuel exit fee",
-        "£20 dual-fuel cashback through MSE Cheap Energy Club",
-        "Ends 5pm Fri 27 Nov (MSE)"
-      ],
-      "rules": {
-        "fullSwitch": null,
-        "minDirectDebits": null,
-        "minPayIn": null,
-        "payInWithinDays": null,
-        "closeOld": null,
-        "jointAllowed": null,
-        "creditCheck": null,
-        "monthlyFee": null,
-        "paidWithinDays": null
-      },
-      "excludes": {
-        "text": [],
-        "groups": [],
-        "bonusSince": null,
-        "heldSince": null
-      },
-      "url": "https://www.fuseenergy.com/",
-      "termsUrl": null,
-      "source": "https://www.moneysavingexpert.com/energy/cec-tariff-1/",
-      "validFrom": "2026-11-18",
-      "validTo": "2026-11-27",
-      "checkedAt": "2026-11-27",
-      "match": {
-        "needs": [
-          "energy"
         ],
         "minMonthlyIn": null,
         "minMonthlySpend": null
@@ -992,7 +944,7 @@
       },
       "date": "2026-10-01",
       "url": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-29"
     },
     {
       "id": "ofgem-cap-2027-q1",
@@ -1005,7 +957,7 @@
       },
       "date": "2027-01-01",
       "url": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-29"
     },
     {
       "id": "boe-base-rate",
@@ -1018,7 +970,7 @@
       },
       "date": "2026-11-05",
       "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-29"
     },
     {
       "id": "mot-max-fee",
@@ -1031,7 +983,7 @@
       },
       "date": null,
       "url": "https://www.gov.uk/getting-an-mot/mot-test-fees",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-29"
     },
     {
       "id": "tv-licence-2026",
@@ -1044,7 +996,7 @@
       },
       "date": "2026-04-01",
       "url": "https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-29"
     },
     {
       "id": "isa-allowance-2026-27",
@@ -1057,7 +1009,7 @@
       },
       "date": "2027-04-05",
       "url": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-29"
     },
     {
       "id": "car-tax-standard",
@@ -1070,7 +1022,7 @@
       },
       "date": "2026-04-01",
       "url": "https://www.gov.uk/vehicle-tax-rate-tables",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-29"
     }
   ]
 }
