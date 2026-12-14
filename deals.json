@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "deals": [
     {
       "id": "bank-switch-barclays-2026-10",
@@ -50,7 +50,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-10-01",
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "current-account"
@@ -108,7 +108,7 @@
       "source": "https://www.lloydsbank.com/current-accounts/switch.html",
       "validFrom": null,
       "validTo": "2027-01-08",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "current-account"
@@ -161,7 +161,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-11-16",
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "current-account"
@@ -215,7 +215,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-05-21",
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "current-account"
@@ -271,7 +271,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "current-account"
@@ -318,7 +318,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "savings"
@@ -366,7 +366,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "savings"
@@ -414,7 +414,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "savings"
@@ -462,7 +462,7 @@
       "source": "https://www.moneysavingexpert.com/savings/savings-accounts-best-interest/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "savings"
@@ -510,53 +510,7 @@
       "source": "https://www.moneysavingexpert.com/savings/savings-accounts-best-interest/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-13",
-      "match": {
-        "needs": [
-          "savings"
-        ],
-        "minMonthlyIn": null,
-        "minMonthlySpend": null
-      }
-    },
-    {
-      "id": "savings-fix1-castletrust",
-      "kind": "savings",
-      "provider": "Castle Trust Bank",
-      "group": null,
-      "title": "5.05% one-year fixed",
-      "summary": "One-year fixed rate e-saver.",
-      "value": {
-        "text": "5.05% AER fixed for 1 year",
-        "amount": 5.05,
-        "unit": "percent AER"
-      },
-      "conditions": [
-        "Money locked for 1 year"
-      ],
-      "rules": {
-        "fullSwitch": null,
-        "minDirectDebits": null,
-        "minPayIn": null,
-        "payInWithinDays": null,
-        "closeOld": null,
-        "jointAllowed": null,
-        "creditCheck": null,
-        "monthlyFee": null,
-        "paidWithinDays": null
-      },
-      "excludes": {
-        "text": [],
-        "groups": [],
-        "bonusSince": null,
-        "heldSince": null
-      },
-      "url": "https://castletrust.co.uk/savings",
-      "termsUrl": null,
-      "source": "https://www.moneysavingexpert.com/savings/savings-accounts-best-interest/",
-      "validFrom": null,
-      "validTo": null,
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "savings"
@@ -603,7 +557,7 @@
       "source": "https://www.getchip.uk/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "savings"
@@ -652,7 +606,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "current-account"
@@ -701,7 +655,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "current-account"
@@ -755,7 +709,7 @@
       "source": "https://www.moneysavingexpert.com/credit-cards/cashback-credit-cards/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "match": {
         "needs": [
           "current-account"
