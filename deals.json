@@ -1,64 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-13",
   "deals": [
-    {
-      "id": "bank-switch-santander-2026-10",
-      "kind": "bank-switch",
-      "provider": "Santander",
-      "group": "Santander",
-      "title": "£240 to switch to Santander Everyday",
-      "summary": "Full switch, then within 60 days pay in £1,500, have 2 household direct debits and put £200 in a Regular Saver.",
-      "value": {
-        "text": "£240 cash (MSE adds a £25 voucher)",
-        "amount": 240,
-        "unit": "GBP one-off"
-      },
-      "conditions": [
-        "Santander's page: offer ends 9 December 2026, may be withdrawn earlier",
-        "Full switch requested on or after 27 Oct 2026",
-        "Within 60 days: pay in £1,500",
-        "Within 60 days: 2 household bill direct debits",
-        "Within 60 days: £200 or more into a Santander Regular Saver",
-        "Paid about 90 days after the switch"
-      ],
-      "rules": {
-        "fullSwitch": true,
-        "minDirectDebits": 2,
-        "minPayIn": 1500,
-        "payInWithinDays": 60,
-        "closeOld": true,
-        "jointAllowed": true,
-        "creditCheck": null,
-        "monthlyFee": 0,
-        "paidWithinDays": 90
-      },
-      "excludes": {
-        "text": [
-          "Not if anyone named held a Santander current account on 1 Jan 2026",
-          "Not if you've had a Santander switch bonus before"
-        ],
-        "groups": [
-          "Santander",
-          "Cahoot"
-        ],
-        "bonusSince": null,
-        "heldSince": "2026-01-01"
-      },
-      "url": "https://www.santander.co.uk/landing/current-accounts/switching",
-      "termsUrl": "https://www.santander.co.uk/assets/s3fs-public/AD_documents/Santander_240_Switch_and_Save_offer_Terms_and_conditions_COREMC0855OCT26PUBCDT.pdf",
-      "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
-      "validFrom": "2026-10-27",
-      "validTo": "2026-12-09",
-      "checkedAt": "2026-11-29",
-      "match": {
-        "needs": [
-          "current-account"
-        ],
-        "minMonthlyIn": 1500,
-        "minMonthlySpend": null
-      }
-    },
     {
       "id": "bank-switch-barclays-2026-10",
       "kind": "bank-switch",
@@ -107,123 +50,12 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-10-01",
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "current-account"
         ],
         "minMonthlyIn": 2000,
-        "minMonthlySpend": null
-      }
-    },
-    {
-      "id": "bank-switch-hsbc-2026-11",
-      "kind": "bank-switch",
-      "provider": "HSBC",
-      "group": "HSBC UK",
-      "title": "£220 to switch to HSBC",
-      "summary": "Open in the app, full switch with 2 direct debits, pay in £2,000 and spend £500 on the card within 60 days.",
-      "value": {
-        "text": "£220 cash",
-        "amount": 220,
-        "unit": "GBP one-off"
-      },
-      "conditions": [
-        "Open in the HSBC app (sole account)",
-        "Within 60 days: full switch with 2 direct debits",
-        "Within 60 days: pay in £2,000",
-        "Within 60 days: spend £500 on the debit card",
-        "Credit check",
-        "MSE says open by 4pm 25 Nov; HSBC's terms say until withdrawn"
-      ],
-      "rules": {
-        "fullSwitch": true,
-        "minDirectDebits": 2,
-        "minPayIn": 2000,
-        "payInWithinDays": 60,
-        "closeOld": true,
-        "jointAllowed": false,
-        "creditCheck": "hard",
-        "monthlyFee": 0,
-        "paidWithinDays": null
-      },
-      "excludes": {
-        "text": [
-          "Not if you've held an HSBC or first direct current account since 1 Jan 2023"
-        ],
-        "groups": [
-          "HSBC UK",
-          "first direct"
-        ],
-        "bonusSince": null,
-        "heldSince": "2023-01-01"
-      },
-      "url": "https://www.hsbc.co.uk/current-accounts/products/bank-account/",
-      "termsUrl": null,
-      "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
-      "validFrom": "2026-06-15",
-      "validTo": null,
-      "checkedAt": "2026-11-29",
-      "match": {
-        "needs": [
-          "current-account"
-        ],
-        "minMonthlyIn": 2000,
-        "minMonthlySpend": null
-      }
-    },
-    {
-      "id": "bank-switch-firstdirect-2026-09",
-      "kind": "bank-switch",
-      "provider": "first direct",
-      "group": "HSBC UK",
-      "title": "£210 to switch to first direct (open by 2 Dec)",
-      "summary": "£175 plus a £35 boost for accounts opened by 2 Dec: switch with 2 direct debits or standing orders and pay in £1,000 within 45 days.",
-      "value": {
-        "text": "£210 cash (£175 after 2 Dec)",
-        "amount": 210,
-        "unit": "GBP one-off"
-      },
-      "conditions": [
-        "Open by 2 Dec 2026 for the extra £35",
-        "Within 45 days: full switch with 2 direct debits or standing orders",
-        "Within 45 days: pay in £1,000",
-        "Within 45 days: 5 card payments and log on to digital banking"
-      ],
-      "rules": {
-        "fullSwitch": true,
-        "minDirectDebits": 2,
-        "minPayIn": 1000,
-        "payInWithinDays": 45,
-        "closeOld": true,
-        "jointAllowed": true,
-        "creditCheck": null,
-        "monthlyFee": 0,
-        "paidWithinDays": null
-      },
-      "excludes": {
-        "text": [
-          "Not if you've ever held a first direct product",
-          "Not if you opened an HSBC current account on or after 1 Jan 2018"
-        ],
-        "groups": [
-          "first direct",
-          "HSBC UK"
-        ],
-        "bonusSince": null,
-        "heldSince": "2018-01-01"
-      },
-      "url": "https://www.firstdirect.com/current-account/",
-      "termsUrl": null,
-      "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
-      "validFrom": "2026-09-14",
-      "validTo": "2026-12-02",
-      "checkedAt": "2026-11-29",
-      "match": {
-        "needs": [
-          "current-account"
-        ],
-        "minMonthlyIn": 1000,
         "minMonthlySpend": null
       }
     },
@@ -240,7 +72,7 @@
         "unit": "GBP one-off"
       },
       "conditions": [
-        "Start the switch by 5 Dec to be paid before Christmas; offer runs to 8 Jan 2027",
+        "Start the full switch by 8 Jan 2027 (the pre-Christmas payment date of 5 Dec has passed)",
         "The old account must already have 3 active direct debits",
         "Can't switch from Halifax or Bank of Scotland",
         "£5 a month fee, waived in any month you pay in £2,000",
@@ -276,7 +108,7 @@
       "source": "https://www.lloydsbank.com/current-accounts/switch.html",
       "validFrom": null,
       "validTo": "2027-01-08",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "current-account"
@@ -329,7 +161,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-11-16",
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "current-account"
@@ -383,7 +215,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-05-21",
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "current-account"
@@ -439,7 +271,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "current-account"
@@ -486,7 +318,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "savings"
@@ -534,7 +366,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "savings"
@@ -582,7 +414,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "savings"
@@ -630,7 +462,7 @@
       "source": "https://www.moneysavingexpert.com/savings/savings-accounts-best-interest/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "savings"
@@ -678,7 +510,7 @@
       "source": "https://www.moneysavingexpert.com/savings/savings-accounts-best-interest/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "savings"
@@ -692,11 +524,11 @@
       "kind": "savings",
       "provider": "Castle Trust Bank",
       "group": null,
-      "title": "5.31% one-year fixed",
+      "title": "5.05% one-year fixed",
       "summary": "One-year fixed rate e-saver.",
       "value": {
-        "text": "5.31% AER fixed for 1 year",
-        "amount": 5.31,
+        "text": "5.05% AER fixed for 1 year",
+        "amount": 5.05,
         "unit": "percent AER"
       },
       "conditions": [
@@ -719,12 +551,12 @@
         "bonusSince": null,
         "heldSince": null
       },
-      "url": "https://www.castletrust.co.uk/savings/1-year-fixed-rate-e-saver/",
+      "url": "https://castletrust.co.uk/savings",
       "termsUrl": null,
       "source": "https://www.moneysavingexpert.com/savings/savings-accounts-best-interest/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-11",
       "match": {
         "needs": [
           "savings"
@@ -738,14 +570,15 @@
       "kind": "savings",
       "provider": "Chip",
       "group": null,
-      "title": "4.87% easy-access cash ISA",
-      "summary": "Easy-access cash ISA; £20,000 a year allowance.",
+      "title": "4.94% easy-access cash ISA (new customers)",
+      "summary": "Easy-access cash ISA at 4.94% variable for 12 months (3.76% standard plus 1.18% new-customer boost); £20,000 a year allowance.",
       "value": {
-        "text": "4.87% AER, tax-free",
-        "amount": 4.87,
+        "text": "4.94% AER, tax-free",
+        "amount": 4.94,
         "unit": "percent AER"
       },
       "conditions": [
+        "New customers: 1.18% boost for 12 months, then 3.76% (variable)",
         "£20,000 ISA allowance a year (tax year ends 5 Apr 2027)"
       ],
       "rules": {
@@ -767,10 +600,10 @@
       },
       "url": "https://www.getchip.uk/",
       "termsUrl": null,
-      "source": "https://www.moneysavingexpert.com/savings/best-cash-isa/",
+      "source": "https://www.getchip.uk/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "savings"
@@ -819,7 +652,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "current-account"
@@ -868,7 +701,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "current-account"
@@ -922,7 +755,7 @@
       "source": "https://www.moneysavingexpert.com/credit-cards/cashback-credit-cards/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-13",
       "match": {
         "needs": [
           "current-account"
@@ -944,7 +777,7 @@
       },
       "date": "2026-10-01",
       "url": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "id": "ofgem-cap-2027-q1",
@@ -957,7 +790,7 @@
       },
       "date": "2027-01-01",
       "url": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "id": "boe-base-rate",
@@ -970,7 +803,7 @@
       },
       "date": "2026-11-05",
       "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "id": "mot-max-fee",
@@ -983,7 +816,7 @@
       },
       "date": null,
       "url": "https://www.gov.uk/getting-an-mot/mot-test-fees",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "id": "tv-licence-2026",
@@ -996,7 +829,7 @@
       },
       "date": "2026-04-01",
       "url": "https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "id": "isa-allowance-2026-27",
@@ -1009,7 +842,7 @@
       },
       "date": "2027-04-05",
       "url": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     },
     {
       "id": "car-tax-standard",
@@ -1022,7 +855,7 @@
       },
       "date": "2026-04-01",
       "url": "https://www.gov.uk/vehicle-tax-rate-tables",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-30"
     }
   ]
 }
