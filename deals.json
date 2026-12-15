@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "deals": [
     {
       "id": "bank-switch-barclays-2026-10",
@@ -50,7 +50,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-10-01",
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "current-account"
@@ -108,7 +108,7 @@
       "source": "https://www.lloydsbank.com/current-accounts/switch.html",
       "validFrom": null,
       "validTo": "2027-01-08",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "current-account"
@@ -161,7 +161,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-11-16",
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "current-account"
@@ -215,7 +215,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": "2026-05-21",
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "current-account"
@@ -271,7 +271,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "current-account"
@@ -318,7 +318,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "savings"
@@ -366,7 +366,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "savings"
@@ -414,7 +414,7 @@
       "source": "https://www.moneysavingexpert.com/savings/best-regular-savings-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "savings"
@@ -462,7 +462,7 @@
       "source": "https://www.moneysavingexpert.com/savings/savings-accounts-best-interest/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "savings"
@@ -510,7 +510,7 @@
       "source": "https://www.moneysavingexpert.com/savings/savings-accounts-best-interest/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "savings"
@@ -524,15 +524,16 @@
       "kind": "savings",
       "provider": "Chip",
       "group": null,
-      "title": "4.94% easy-access cash ISA (new customers)",
-      "summary": "Easy-access cash ISA at 4.94% variable for 12 months (3.76% standard plus 1.18% new-customer boost); £20,000 a year allowance.",
+      "title": "4.80% easy-access cash ISA (new customers)",
+      "summary": "Easy-access cash ISA at 4.80% variable for 12 months (3.76% standard plus 1.04% new-customer boost); £20,000 a year allowance.",
       "value": {
-        "text": "4.94% AER, tax-free",
-        "amount": 4.94,
+        "text": "4.80% AER, tax-free",
+        "amount": 4.8,
         "unit": "percent AER"
       },
       "conditions": [
-        "New customers: 1.18% boost for 12 months, then 3.76% (variable)",
+        "New customers: 1.04% boost for 12 months, then 3.76%",
+        "Tracker: moves with the Bank of England base rate",
         "£20,000 ISA allowance a year (tax year ends 5 Apr 2027)"
       ],
       "rules": {
@@ -557,7 +558,7 @@
       "source": "https://www.getchip.uk/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "savings"
@@ -606,7 +607,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "current-account"
@@ -655,7 +656,7 @@
       "source": "https://www.moneysavingexpert.com/banking/compare-best-bank-accounts/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "current-account"
@@ -709,7 +710,7 @@
       "source": "https://www.moneysavingexpert.com/credit-cards/cashback-credit-cards/",
       "validFrom": null,
       "validTo": null,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "match": {
         "needs": [
           "current-account"
